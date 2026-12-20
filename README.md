@@ -4,7 +4,17 @@
 
 肥鱼工作室是一个 **DSH 客户端插件**：八套模型角色在同一个小屋里入座、工作、眨眼、庆祝；右侧群聊把用户消息、助手答复、子代理委派与回传整理成可读的交互记录；底部悬浮输入框可以选一位在岗角色，让纸飞机把消息直接送到对应席位。
 
-> **状态：Alpha 预览**（`0.1.0-alpha.1`）。面向 DeepSeek Harness `0.3.0-rc.4` 及以上版本，接口可能随 DSH 更新调整。
+An illustrated multi-agent studio for DeepSeek Harness: eight animated model characters, live work status, and a read-only crew ledger.
+
+> **状态：Alpha 预览**（`0.1.0-alpha.1`）。面向 DeepSeek Harness `0.3.0-rc.4` 及以上版本，接口可能随 DSH 更新调整。目前在 GitHub 发布，尚未发布到 npm。
+
+## 界面预览
+
+| 夜灯 | 晨光 |
+| --- | --- |
+| ![夜灯主题的肥鱼工作室](docs/studio-night.png) | ![晨光主题的肥鱼工作室](docs/studio-morning.png) |
+
+预览使用演示会话数据，展示当前版本的主舞台、群聊记录与两套房间背景。
 
 ## 功能
 
@@ -19,14 +29,27 @@
 
 ## 安装
 
-插件当前处于 Alpha 阶段，尚未提交到 npm。可以在已安装 DSH 的环境里把本仓库作为本地插件包加载，包名是 `dsh-chibi-studio`。DSH 会读取 `package.json` 中的 `dsh.bundle.patch`、客户端入口和 `icon.png`。
+当前可以从 GitHub 安装，包名是 `dsh-chibi-studio`。要求 DeepSeek Harness `^0.3.0-rc.4`。
 
-要求：
+**DSH Desktop**
 
-- DeepSeek Harness `^0.3.0-rc.4`
-- 使用「模型人设」注入子代理时，建议先在 DSH 的 **设置 → Agent 预设** 选择「标准」，再新建会话。子代理默认继承主会话预设；如果主会话自带很强的角色设定，可能压过这里的模型人设。
+打开 **插件 → 添加插件**，填入：
 
-启用后可进入「肥鱼工作室」页签，首次打开如果看不到角色，先发起一个会话或唤起带 `[studio]` 前缀描述的子代理。
+```text
+github:HoppoChan0721/dsh-chibi-studio
+```
+
+确认来源后安装并启用。启用后进入「肥鱼工作室」页签。
+
+**DSH CLI**
+
+```bash
+dsh plugin --profile web add github:HoppoChan0721/dsh-chibi-studio
+```
+
+把 `web` 换成实际使用的 profile，安装完成后按 DSH 的提示启用。DSH Desktop 的 profile 由桌面端管理，请在桌面端插件页安装。
+
+首次打开如果看不到角色，先发起一个会话或唤起带 `[studio]` 前缀描述的子代理。使用「模型人设」注入子代理时，建议先在 DSH 的 **设置 → Agent 预设** 选择「标准」，再新建会话。子代理默认继承主会话预设；如果主会话自带很强的角色设定，可能压过这里的模型人设。
 
 ## 默认模型人设
 

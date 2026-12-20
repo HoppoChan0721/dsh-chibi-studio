@@ -41,6 +41,7 @@
     "locale/*.json",
     "icon.png",
     "docs",
+    "screenshots.json",
     "README.md",
     "LICENSE"
   ],
