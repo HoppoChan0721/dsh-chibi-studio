@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <!-- Feiyu Studio v23.3 mark: eight persona-colored seats around one group-chat bubble.
+       Source of truth for icon.png; rendered to a transparent 512 x 512 RGBA PNG.
+       The owner-corrected themes, clockwise from 12 o'clock in roster order:
+       DeepSeek ocean cyan; GPT pale blush pink (white + pink theme); GLM ink black;
+       Claude autumn orange; Gemini star magenta; Qwen porcelain blue; Kimi cool grey-white;
+       Grok golden yellow.
+       All eight seats share ONE treatment: equal-radius, pure flat solid fills, no
+       gradients, glints, shadows or strokes. The RGB accents in runtime.js are the
+       legible UI tints of these themes; GLM text is lifted to smoky violet-grey on the
+       dark studio, while its icon seat stays true ink black. Only the central chat
+       bubble keeps its soft two-stop brand gradient. -->
+  <defs>
+    <linearGradient id="feiyu-chat-bubble" x1="12" y1="12" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#63DCFF"/>
+      <stop offset="1" stop-color="#5370FF"/>
+    </linearGradient>
+  </defs>
+  <!-- DeepSeek · ocean cyan -->
+  <circle data-model="deepseek" cx="18.00" cy="4.90" r="2.45" fill="#2EB9F2"/>
+  <!-- GPT · pale blush pink -->
+  <circle data-model="gpt" cx="27.26" cy="8.74" r="2.45" fill="#F7B5CE"/>
+  <!-- GLM · ink black -->
+  <circle data-model="glm" cx="31.10" cy="18.00" r="2.45" fill="#2B2738"/>
+  <!-- Claude · autumn orange -->
+  <circle data-model="claude" cx="27.26" cy="27.26" r="2.45" fill="#F0875D"/>
+  <!-- Gemini · star magenta -->
+  <circle data-model="gemini" cx="18.00" cy="31.10" r="2.45" fill="#E469D1"/>
+  <!-- Qwen · porcelain blue -->
+  <circle data-model="qwen" cx="8.74" cy="27.26" r="2.45" fill="#4C8DF6"/>
+  <!-- Kimi · cool grey-white -->
+  <circle data-model="kimi" cx="4.90" cy="18.00" r="2.45" fill="#D5DCE6"/>
+  <!-- Grok · golden yellow -->
+  <circle data-model="grok" cx="8.74" cy="8.74" r="2.45" fill="#F4C542"/>
+  <!-- One rounded chat bubble with three dots: the eight seats share one conversation. -->
+  <path d="M14.3 12.2h7.4a3.25 3.25 0 0 1 3.25 3.25v3.6a3.25 3.25 0 0 1-3.25 3.25h-4.8l-3.65 2.75c-.43.32-.9.02-.9-.5v-2.43a3.25 3.25 0 0 1-2.7-3.2v-3.47A3.25 3.25 0 0 1 14.3 12.2Z" fill="url(#feiyu-chat-bubble)"/>
+  <circle cx="14.55" cy="17.25" r="1.02" fill="#F7FCFF"/>
+  <circle cx="18.00" cy="17.25" r="1.02" fill="#F7FCFF"/>
+  <circle cx="21.45" cy="17.25" r="1.02" fill="#F7FCFF"/>
+</svg>

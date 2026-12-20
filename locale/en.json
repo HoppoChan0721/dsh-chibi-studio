@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Feiyu Studio",
+    "description": "Adds a Feiyu Studio view to an active conversation: the lead and task subagents tagged [studio] form a crew of up to seven seats that rotate automatically. Eight chibi avatar packs, soft gray-white office workstations, per-character idle and work motions, a group-chat style crew feed and expandable task originals. Non-working members can rest or be archived: archived members leave the stage, roster and read bridges while a read-only chat copy is kept; real DSH sessions are never deleted or stopped, and members return on manual recall or when DSH wakes them. The floating composer can message continuable subagents and attach images or files. Model personas lets you write a custom persona for each of DeepSeek, GPT, GLM, Claude, Gemini, Qwen, Kimi and Grok; when a subagent of that model runs, the text is prepended near the top of its system prompt. Leave it blank to disable. Root conversations are untouched. The atelier reads public projections, never edits chat records and uploads no message text; personas live in local DSH plugin settings."
+  }
+}

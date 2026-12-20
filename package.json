@@ -1,0 +1,65 @@
+{
+  "name": "dsh-chibi-studio",
+  "version": "0.1.0-alpha.1",
+  "description": "Feiyu Studio: a full-screen painted anime atelier and persistent read-only crew interaction ledger for DeepSeek Harness multi-agent teams, with eight avatar packs, live status capsules, member work views, context occupancy, tool progress, shared tasks and expandable trajectory-style records driven by public session snapshots.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HoppoChan0721/dsh-chibi-studio.git"
+  },
+  "homepage": "https://github.com/HoppoChan0721/dsh-chibi-studio#readme",
+  "bugs": {
+    "url": "https://github.com/HoppoChan0721/dsh-chibi-studio/issues"
+  },
+  "type": "module",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "multi-agent",
+    "visualization",
+    "chibi",
+    "sprite-animation"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "~3.20.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.png"
+  },
+  "files": [
+    "index.js",
+    "personas.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.png",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node scripts/build-client.mjs",
+    "check": "node scripts/check-package.mjs",
+    "test": "node scripts/test-adapters.mjs && node scripts/test-persona-host.mjs && node scripts/test-crew-layout.mjs && node scripts/test-backdrop.mjs && node scripts/test-inactive-default.mjs && node scripts/test-attachments.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  }
+}
