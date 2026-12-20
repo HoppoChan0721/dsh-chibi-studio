@@ -29,7 +29,7 @@ An illustrated multi-agent studio for DeepSeek Harness: eight animated model cha
 
 ## 安装
 
-当前可以从 GitHub 安装，包名是 `dsh-chibi-studio`。要求 DeepSeek Harness `^0.3.0-rc.4`。
+当前可以从 GitHub 安装，包名是 `dsh-chibi-studio`。要求 DeepSeek Harness `^0.3.0-rc.4`，并且本机 `git` 已加入 `PATH`。
 
 **DSH Desktop**
 
